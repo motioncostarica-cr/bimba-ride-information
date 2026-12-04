@@ -6,7 +6,7 @@ These tools cannot access rider accounts, process payments, reserve or control v
 
 ## Standalone CLI — no npm required
 
-Requires Node.js 22 or later. Download `bimba-info.mjs` from the [v1.1.0 release](https://github.com/motioncostarica-cr/bimba-ride-information/releases/tag/v1.1.0), then run:
+Requires Node.js 22 or later. Download `bimba-info.mjs` from the [v1.1.1 release](https://github.com/motioncostarica-cr/bimba-ride-information/releases/tag/v1.1.1), then run:
 
 ```sh
 node bimba-info.mjs --version

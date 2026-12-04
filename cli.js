@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 import {BimbaClient} from './index.js';
-const version='1.1.0';
+const version='1.1.1';
 const [command,...rest]=process.argv.slice(2);
 const usage='Usage: bimba-info service | pricing [minutes] | parking [station name] | steps';
 if(command==='--version'||command==='-v') console.log(`bimba-info ${version}`);

@@ -5,7 +5,7 @@ const cli=fs.readFileSync(new URL('cli.js',root),'utf8').replace(/^#![^\n]*\n/,'
 const metadata=JSON.parse(fs.readFileSync(new URL('package.json',root),'utf8'));
 if(!cli.includes(`const version='${metadata.version}';`))throw new Error('CLI version and release metadata differ.');
 fs.mkdirSync(new URL('dist/',root),{recursive:true});
-const output='#!/usr/bin/env node\n'+client+'\n'+cli;
+const output="#!/usr/bin/env node\nimport {pathToFileURL} from 'node:url';\n"+client+"\nif(process.argv[1] && pathToFileURL(process.argv[1]).href===import.meta.url){\n"+cli+'\n}\n';
 fs.writeFileSync(new URL('dist/bimba-info.mjs',root),output,{mode:0o755});
 const hash=createHash('sha256').update(output).digest('hex');
 fs.writeFileSync(new URL('dist/SHA256SUMS',root),hash+'  bimba-info.mjs\n');
