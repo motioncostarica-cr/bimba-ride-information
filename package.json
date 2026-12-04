@@ -1,0 +1,17 @@
+{
+  "name":"@gobimba/ride-information",
+  "version":"1.1.0",
+  "description":"Official Bimba public read-only JavaScript SDK and standalone CLI",
+  "private":true,
+  "type":"module",
+  "main":"index.js",
+  "exports":"./index.js",
+  "bin":{"bimba-info":"cli.js"},
+  "engines":{"node":">=22"},
+  "scripts":{"build":"node scripts/build-cli.mjs","test":"node --test tests/client.test.mjs"},
+  "homepage":"https://gobimba.com/sdk/",
+  "repository":{"type":"git","url":"https://github.com/motioncostarica-cr/bimba-ride-information.git"},
+  "bugs":{"url":"https://github.com/motioncostarica-cr/bimba-ride-information/issues"},
+  "license":"UNLICENSED",
+  "keywords":["bimba","gobimba","sdk","cli","electric-bike","santa-teresa"]
+}
